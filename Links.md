@@ -17,6 +17,10 @@
 [Active Band Pass Filter](https://www.electronics-tutorials.ws/filter/filter_7.html)  
 [How to Build an Active Low Pass Filter Circuit with an Op Amp](http://www.learningaboutelectronics.com/Articles/Active-op-amp-low-pass-filter-circuit.php)  
 
+## Parts
+
+[Capacitor Markings](http://www.robotoid.com/appnotes/electronics-capacitor-markings.html)  
+
 ## Tools  
 
 [Circuit Design Software On Mac](https://easyeda.com/GerryChen/Circuit_Design_Software_On_Mac-WwqI0UbtL)  
